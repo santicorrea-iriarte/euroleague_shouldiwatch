@@ -1,0 +1,22 @@
+{
+ "margin": 5,
+ "total_points": 155,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Nadir Hifi",
+   "team": "PRS",
+   "pts": 25,
+   "reb": 0,
+   "ast": 0,
+   "pir": 19,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 15,
+ "ties": 8,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 6,
+ "clutch": null
+}
