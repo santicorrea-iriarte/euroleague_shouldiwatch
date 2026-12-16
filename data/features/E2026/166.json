@@ -1,0 +1,22 @@
+{
+ "margin": 1,
+ "total_points": 199,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Theo Maledon",
+   "team": "MAD",
+   "pts": 29,
+   "reb": 4,
+   "ast": 6,
+   "pir": 39,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 2,
+ "ties": 3,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 9,
+ "clutch": "missed"
+}
