@@ -1,0 +1,22 @@
+{
+ "margin": 12,
+ "total_points": 194,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Chris Jones",
+   "team": "RED",
+   "pts": 25,
+   "reb": 0,
+   "ast": 3,
+   "pir": 28,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 9,
+ "ties": 4,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 7,
+ "clutch": null
+}
