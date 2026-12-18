@@ -1,0 +1,22 @@
+{
+ "margin": 13,
+ "total_points": 183,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Talen Horton Tucker",
+   "team": "ULK",
+   "pts": 28,
+   "reb": 5,
+   "ast": 5,
+   "pir": 27,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 3,
+ "ties": 2,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 1,
+ "clutch": null
+}

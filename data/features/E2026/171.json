@@ -1,0 +1,22 @@
+{
+ "margin": 1,
+ "total_points": 219,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Elijah Bryant",
+   "team": "HTA",
+   "pts": 25,
+   "reb": 1,
+   "ast": 4,
+   "pir": 29,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 20,
+ "ties": 22,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 5,
+ "clutch": null
+}

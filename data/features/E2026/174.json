@@ -1,0 +1,22 @@
+{
+ "margin": 6,
+ "total_points": 208,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Armoni Brooks",
+   "team": "PAM",
+   "pts": 34,
+   "reb": 6,
+   "ast": 3,
+   "pir": 36,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 0,
+ "ties": 4,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 0,
+ "clutch": null
+}
