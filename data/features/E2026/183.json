@@ -1,0 +1,22 @@
+{
+ "margin": 8,
+ "total_points": 178,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Dain Dainja",
+   "team": "BAR",
+   "pts": 18,
+   "reb": 10,
+   "ast": 3,
+   "pir": 36,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 5,
+ "ties": 1,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 16,
+ "clutch": null
+}

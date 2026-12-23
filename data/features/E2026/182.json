@@ -1,0 +1,22 @@
+{
+ "margin": 11,
+ "total_points": 191,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Carlik Jones",
+   "team": "PAR",
+   "pts": 33,
+   "reb": 2,
+   "ast": 5,
+   "pir": 32,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 7,
+ "ties": 3,
+ "late_lead_changes": 0,
+ "winner_max_deficit": 2,
+ "clutch": null
+}
