@@ -1,0 +1,31 @@
+{
+ "margin": 2,
+ "total_points": 180,
+ "periods": 4,
+ "stars": [
+  {
+   "name": "Elijah Bryant",
+   "team": "HTA",
+   "pts": 26,
+   "reb": 3,
+   "ast": 0,
+   "pir": 27,
+   "triple_double": false
+  },
+  {
+   "name": "Jimmy Clark Iii",
+   "team": "TEL",
+   "pts": 27,
+   "reb": 4,
+   "ast": 6,
+   "pir": 31,
+   "triple_double": false
+  }
+ ],
+ "has_pbp": true,
+ "lead_changes": 9,
+ "ties": 7,
+ "late_lead_changes": 1,
+ "winner_max_deficit": 6,
+ "clutch": "missed"
+}
